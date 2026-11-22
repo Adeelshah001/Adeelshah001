@@ -1,20 +1,20 @@
 # Adeel
 
-💻 Computer Science Student
+<h3>💻 Computer Science Student</h3>
 
-👷 Amazon Fulfillment Associate
+<h3>👷 Amazon Fulfillment Associate</h3>
 
-🤖 Amateur AI Guy
+<h3>🤖 Amateur AI Guy</h3>
 
 
-<p>
+<h3>
   <b>Slop Stack:</b>&nbsp;
   <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg" alt="Antigravity" title="Google Antigravity" width="25" height="25" />
   <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" alt="ChatGPT" title="ChatGPT" width="25" height="25" />
   <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/codex-color.svg" alt="Codex" title="OpenAI Codex" width="25" height="25" />
   <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" title="Google Gemini" width="25" height="25" />
   <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/muse-color.svg" alt="Muse" title="Meta Muse" width="25" height="25" />
-</p>
+</h3>
 
 <!--
 **Adeelshah001/Adeelshah001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
