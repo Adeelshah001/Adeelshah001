@@ -1,11 +1,11 @@
-# Adeel
+
+# [![Typing SVG](https://readme-typing-svg.demolab.com?font=&weight=900&size=40&duration=3000&pause=1000&color=F75400&vCenter=true&width=435&lines=Adeel)](https://git.io/typing-svg)
 
 <h3>💻 Computer Science Student</h3>
 
 <h3>👷 Amazon Fulfillment Associate</h3>
 
 <h3>🤖 Amateur AI Guy</h3>
-
 
 <h3>
   <b>Slop Stack:</b>&nbsp;
