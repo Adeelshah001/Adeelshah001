@@ -30,4 +30,4 @@
 - ⚡ Fun fact: ...
 -->
 
-<p><a href="https://ko-fi.com/adeelshah"><img src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support me on Ko-fi"></a></p>
+<p><a href="https://ko-fi.com/adeelshah"><img src="kofi-banner.png" alt="Support me on Ko-fi" width="300"></a></p>
